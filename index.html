@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhammad | Agentic AI Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0b1120;
+color:#ffffff;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(10px);
+position:fixed;
+width:100%;
+top:0;
+z-index:1000;
+}
+
+nav h2{
+color:#00f5ff;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-size:14px;
+}
+
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:150px 10% 100px 10%;
+min-height:100vh;
+}
+
+.hero-text{
+max-width:600px;
+}
+
+.hero-text h1{
+font-size:50px;
+line-height:1.2;
+background:linear-gradient(90deg,#00f5ff,#8b5cf6);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+.hero-text p{
+margin-top:20px;
+color:#94a3b8;
+font-size:18px;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:12px 30px;
+border-radius:30px;
+background:linear-gradient(90deg,#00f5ff,#8b5cf6);
+color:white;
+text-decoration:none;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+box-shadow:0 10px 25px rgba(0,245,255,0.4);
+}
+
+.hero-img img{
+width:350px;
+border-radius:50%;
+border:4px solid #00f5ff;
+box-shadow:0 0 40px rgba(0,245,255,0.6);
+animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-15px);}
+100%{transform:translateY(0);}
+}
+
+section{
+padding:80px 10%;
+}
+
+.section-title{
+font-size:32px;
+margin-bottom:40px;
+color:#00f5ff;
+text-align:center;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+padding:30px;
+border-radius:20px;
+backdrop-filter:blur(15px);
+margin-bottom:30px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+.skills .skill{
+margin-bottom:20px;
+}
+
+.progress{
+height:8px;
+background:#1e293b;
+border-radius:20px;
+overflow:hidden;
+}
+
+.progress-bar{
+height:8px;
+background:linear-gradient(90deg,#00f5ff,#8b5cf6);
+width:0;
+transition:2s;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#0b1120;
+color:#94a3b8;
+}
+
+@media(max-width:900px){
+.hero{
+flex-direction:column;
+text-align:center;
+}
+.hero-img{
+margin-top:40px;
+}
+.hero-img img{
+width:250px;
+}
+}
+</style>
+</head>
+<body>
+
+<nav>
+<h2>Muhammad</h2>
+<div>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<div class="hero">
+<div class="hero-text">
+<h1>Agentic AI Developer</h1>
+<p>
+Building intelligent AI systems that think, decide and act.
+Passionate about automation, cloud AI and modern AI solutions.
+</p>
+<a href="#contact" class="btn">Hire Me</a>
+</div>
+
+<div class="hero-img">
+<img src="profile.jpg" alt="Muhammad Profile">
+</div>
+</div>
+
+<section id="about">
+<h2 class="section-title">About Me</h2>
+<div class="card">
+<p>
+I am an AI enthusiast from Quetta, Balochistan.
+I have completed FSc and currently studying at SMIT.
+I have completed Agentic AI course and focus on building intelligent autonomous systems using cloud technologies.
+</p>
+</div>
+</section>
+
+<section id="skills">
+<h2 class="section-title">My Skills</h2>
+
+<div class="card skills">
+<div class="skill">
+<p>Agentic AI</p>
+<div class="progress"><div class="progress-bar" data-width="90%"></div></div>
+</div>
+
+<div class="skill">
+<p>Cloud AI Integration</p>
+<div class="progress"><div class="progress-bar" data-width="85%"></div></div>
+</div>
+
+<div class="skill">
+<p>Automation Systems</p>
+<div class="progress"><div class="progress-bar" data-width="88%"></div></div>
+</div>
+
+<div class="skill">
+<p>HTML / CSS</p>
+<div class="progress"><div class="progress-bar" data-width="80%"></div></div>
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<h2 class="section-title">Contact</h2>
+<div class="card">
+<p>Email: learnagentica@gmail.com</p>
+<p>Location: Quetta, Balochistan</p>
+</div>
+</section>
+
+<footer>
+© 2026 Muhammad | Agentic AI Developer
+</footer>
+
+<script>
+    const bars = document.querySelectorAll(".progress-bar");
+
+    window.addEventListener("scroll", () => {
+        bars.forEach(bar => {
+            const position = bar.getBoundingClientRect().top;
+            if (position < window.innerHeight) {
+                bar.style.width = bar.getAttribute("data-width");
+            }
+        });
+    });
+</script>
+
+</body>
+</html>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
